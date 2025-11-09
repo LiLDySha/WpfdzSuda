@@ -1,0 +1,19 @@
+﻿<Window x:Class="WpfdzSuda.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfdzSuda"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <StackPanel Margin="20">
+        <Button Name="StartProgressBarBtn" Content="Запустить прогресс-бар" Margin="0,0,0,10" Click="StartProgressBarBtn_Click"/>
+        <Button Name="StartHighPriorityBtn" Content="Запустить поток с высоким приоритетом" Margin="0,0,0,10" Click="StartHighPriorityBtn_Click"/>
+        <Button Name="UpdateUIWithoutDispatcherBtn" Content="Обновить UI без Dispatcher" Margin="0,0,0,10" Click="UpdateUIWithoutDispatcherBtn_Click"/>
+        <ProgressBar Name="ProgressBar" Height="20" Minimum="0" Maximum="100" Margin="0,20,0,0"/>
+        <TextBlock Name="TextBlock1" Text="Поток 1: 0" Margin="0,0,0,10"/>
+        <TextBlock Name="TextBlock2" Text="Поток 2: 0" Margin="0,0,0,10"/>
+        <TextBlock Name="TextBlock3" Text="Поток 3: 0"/>
+        <Button Content="Запустить потоки" Click="StartThreadsBtn_Click" Margin="0,20,0,0"/>
+    </StackPanel>
+</Window>
